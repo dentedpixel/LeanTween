@@ -1170,12 +1170,12 @@ public class LeanTween : MonoBehaviour {
     * <summary>Fade a Unity UI Canvas Group</summary>
     * 
     * @method LeanTween.alphaCanvas
-    * @param {RectTransform} rectTransform:RectTransform RectTransform that the CanvasGroup is attached to
+    * @param {CanvasGroup} canvasGroup:CanvasGroup CanvasGroup to fade
     * @param {float} to:float the final alpha value (0-1)
     * @param {float} time:float The time with which to fade the object
     * @return {LTDescr} LTDescr an object that distinguishes the tween
     * @example
-    * LeanTween.alphaCanvas(gameObject.GetComponent&lt;RectTransform&gt;(), 0f, 1f) .setLoopPingPong();
+    * LeanTween.alphaCanvas(gameObject.GetComponent&lt;CanvasGroup&gt;(), 0f, 1f).setLoopPingPong();
     */  
     public static LTDescr alphaCanvas(CanvasGroup canvasGroup, float to, float time){
         return pushNewTween(canvasGroup.gameObject, new Vector3(to,0,0), time, options().setCanvasGroupAlpha());
