@@ -836,7 +836,7 @@ public class LeanTween : MonoBehaviour {
 
     public static bool isPaused(RectTransform rect)
     {
-        return isTweening(rect.gameObject);
+        return isPaused(rect.gameObject);
     }
 
     /**
